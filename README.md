@@ -1,0 +1,1 @@
+Simple vibecoded calculator with dark mode support
